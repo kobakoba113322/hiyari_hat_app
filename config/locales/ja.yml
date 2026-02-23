@@ -1,0 +1,18 @@
+ja:
+  activerecord:
+    attributes:
+      user:
+        name: "氏名"
+        password: "パスワード"
+        password_confirmation: "パスワード"
+
+    errors:
+      models:
+        user:
+          attributes:
+            name:
+              blank: "を入力してください"
+            password:
+              blank: "を入力してください"
+            password_confirmation:
+              confirmation: "が一致しません"

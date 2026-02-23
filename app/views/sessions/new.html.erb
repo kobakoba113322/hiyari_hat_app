@@ -1,0 +1,23 @@
+<div class="bg-primary-subtle min-vh-100 d-flex justify-content-center align-items-center">
+  <div class="p-4 rounded-4 border border-primary-subtle bg-white" style="width: 420px;">
+    <div>
+<div class="text-center"><h1 class="text-primary">ログイン</h1></div>
+
+<%= form_with url: login_path, local: true, data: { turbo: false }, class: "text-center" do %>
+    <div>
+        <%= label_tag :name, "名前", class: "fw-bold text-primary shadow outline-box" %><br>
+        <div class="text-center"><%= text_field_tag :name %></div>
+    </div>
+    <div>
+        <%= label_tag :password, "パスワード", class: "fw-bold text-primary shadow outline-box" %><br>
+        <%= password_field_tag :password %>
+    </div>
+
+    <div id= "button" class="button"><%= submit_tag "ログイン", class: "btn btn-primary press-btn mt-3" %></div>
+<% end %>
+
+<hr>
+
+<div class="text-center"><%= link_to "新規登録はこちら", signup_path, class: "text-decoration-none" %></div>
+</div>
+</div>

@@ -1,0 +1,27 @@
+<h1 class="p-5 w-100 mx-auto text-center font-propathy page-title">編集画面</h1>
+
+<%= form_with model: @incident,class:"card mb-3 shadow-sm w-50 mx-auto p-4", local: true do |f| %>
+    <div>
+         <div class="mb-3 d-flex align-items-center justify-content-between">
+            <%= f.label :title, "タイトル" %>
+            <%= f.text_field :title, class: "w-75" %><br>
+        </div>
+        <div class="mb-3 d-flex align-items-center justify-content-between">
+            <%= f.label :date, "日付　" %>
+            <%= f.date_field :date, class: "w-75" %><br>
+        </div>
+         <div class="mb-3 d-flex align-items-center justify-content-between">
+            <%= f.label :place, "場所　" %>
+            <%= f.text_field :place, class: "w-75" %><br>
+        </div>
+        <div class="mb-3 d-flex align-items-start justify-content-between">
+            <%= f.label :content, "内容　" %>
+            <%= f.text_area :content, class: "w-75 form-control", rows: 6 %><br>
+        </div>
+        <div class="d-flex justify-content-between">
+            <%= link_to "戻る", incidents_path, class: "btn btn-outline-secondary" %>
+            <%= f.submit "更新", class: "btn btn-outline-secondary" %>
+        </div>
+
+    </div>
+<% end %>

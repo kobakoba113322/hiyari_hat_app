@@ -1,0 +1,35 @@
+@import "bootstrap";
+
+ul.no-style {
+  list-style: none;
+  padding-left: 0;
+}
+.text-center {
+  text-decoration: none;
+}
+.font-propathy {
+  font-family: "Noto Sans JP", sans-serif;
+}
+body {
+  background: linear-gradient(
+    135deg,
+    #f0f4ff 0%,
+    #e6f7ff 50%,
+    #ffffff 100%
+  );
+  min-height: 100vh;
+}
+.page-title {
+  font-size: 2.6rem;
+  font-weight: 800;
+  text-align: center;
+  letter-spacing: 0.15em;
+  margin-top: 40px;
+  margin-bottom: 40px;
+
+  background: linear-gradient(90deg, #0d6efd, #20c997);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  position: relative;
+}
+
